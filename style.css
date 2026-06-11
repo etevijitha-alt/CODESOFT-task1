@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#80d4e4;
+    color:#333;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+section{
+    padding:40px;
+    text-align:center;
+}
+
+#about img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    margin:20px 0;
+    border:4px solid #333;
+}
+
+#skills ul{
+    list-style:none;
+}
+
+#skills li{
+    display:inline-block;
+    background:#333;
+    color:white;
+    padding:10px 15px;
+    margin:10px;
+    border-radius:5px;
+}
+
+.project{
+    background:#262525;
+    color:white;
+    margin:20px auto;
+    padding:20px;
+    width:80%;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.project img{
+    width:100%;
+    max-width:400px;
+    border-radius:10px;
+}
+
+.project h3{
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#007BFF;
+    color:white;
+    text-decoration:none;
+    padding:12px 20px;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+.btn:hover{
+    background:#0056b3;
+}
+
+#contact p{
+    margin:10px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
